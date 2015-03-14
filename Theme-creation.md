@@ -1,5 +1,3 @@
-# About application custom theme creation
-
 # Prerequisites
 
   * Knowledge of Android SDK & dev tools - Sorry, theme creation is not user-friendly for the moment at is relies on the Android SDK theme framework.
