@@ -10,9 +10,9 @@ Each layout is defined in a XML file that should be in a `/layouts` directory in
 
 **Note:** You have to manually create the `layouts` directory on your SD card (it isn't created by OSMTracker) then drop your XML files in it.
 
-Ex (Storage dir. defined in settings is /osmtracker):
-  * /sdcard/osmtracker/layouts/cycling.xml
-  * /sdcard/osmtracker/layouts/trek.xml
+Ex (Storage dir. defined in settings is `/osmtracker`):
+  * `/sdcard/osmtracker/layouts/cycling.xml`
+  * `/sdcard/osmtracker/layouts/trek.xml`
   * ...
 
 Each file matching these criteria will be listed as a potential layout in the settings screen. If the layout is invalid (incorrect XML syntax) the application will display a black screen instead of buttons. You can then go back to settings, and choose the default layout to have the buttons displayed again.
@@ -23,7 +23,7 @@ Each file matching these criteria will be listed as a potential layout in the se
 
 Each XML file must use the following syntax:
 
-```
+```xml
 <layouts>
 
  <layout name="root">
@@ -40,21 +40,17 @@ Each XML file must use the following syntax:
 </layouts>
 ```
 
-<font color='red'><b>Important</b></font>:
+**Important:**
   * Each layout file must start with the `<layouts>` root tag, and define one or more `<layout>`. At least one layout with the name **root** must be defined.
-  * Your file must not include XML header `<?xml version="1.0" encoding="utf-8"?>`. If you do so, please ensure that your file **doesn't** contains a [BOM](http://en.wikipedia.org/wiki/Byte_order_mark). The Android XML parser that cannot parse XML files with a header **and** a BOM (Or I didn't find how to do it !)
+  * Your file must not include an XML header `<?xml version="1.0" encoding="utf-8"?>`. If you do so, please ensure that your file **doesn't** contains a [BOM](http://en.wikipedia.org/wiki/Byte_order_mark). The Android XML parser that cannot parse XML files with a header **and** a BOM (Or I didn't find how to do it !)
 
-## 
-
-&lt;layout&gt;
-
-
+## `<layout>`
 
 A `<layout>` corresponds to a page of buttons. The first layout displayed is the layout with `name="root"`, so `<layout name="root">` is mandatory.
 
 Each layout can be subdivided in `<row>` of buttons:
 
-```
+```xml
 <layout name="amenity">
  <row>
   <button ... />  
@@ -67,45 +63,41 @@ Each layout can be subdivided in `<row>` of buttons:
 </layout>
 ```
 
-## 
-
-&lt;button&gt;
-
-
+## `<button>`
 
 This tag represents a button, and uses the following syntax: `<button type="..." label="..." (icon="...") (iconpos="...") (targetlayout="...") />`
 
   * **type** is mandatory, and can be:
-    * _voicerec_ : For a voice recording button.
-    * _picture_ : For a picture button (Launches camera application).
-    * _textnote_ : For the text note button.
-    * _tag_ : For a classic tag button.
-    * _page_ : To allow navigation between button pages.
-      * A _page_ button must define a _targetlayout_ attribute, pointing to the layout to display. The value of _targetlayout_ must match the name of another layout.
+    * `voicerec` : For a voice recording button.
+    * `picture` : For a picture button (Launches camera application).
+    * `textnote` : For the text note button.
+    * `tag` : For a classic tag button.
+    * `page` : To allow navigation between button pages.
+      * A `page` button must define a `targetlayout` attribute, pointing to the layout to display. The value of `targetlayout` must match the name of another layout.
 
-  * **label** is mandatory for _tag_ and _page_ buttons. It will be used as a label for the button, and as the waypoint tag name for tag buttons. For special buttons like _voicerec_, _picture_ or _textnote_ the label is automatically retrieved from the application string resources and cannot be changed.
+  * **label** is mandatory for `tag` and `page` buttons. It will be used as a label for the button, and as the waypoint tag name for tag buttons. For special buttons like `voicerec`, `picture` or `textnote` the label is automatically retrieved from the application string resources and cannot be changed.
 
   * **icon** is optional, and can be used to specify an icon for the button.
-    * The icon must be a relative filename with extension (Ex: "airport.png").
+    * The icon must be a relative filename with extension (Ex: `airport.png`).
     * Icons should be in the same directory as the layout file, and in PNG format.
 
-  * **iconpos** _(Since v0.5.2)_ is optional, and can be used to specify where the icon should be drawn on the button. Possible values are _auto,top,right,bottom_ or _left_.
+  * **iconpos** _(Since v0.5.2)_ is optional, and can be used to specify where the icon should be drawn on the button. Possible values are `auto`,`top`,`right`,`bottom` or `left`.
     * This attribute helps to prevent text to be cut off with some layout/orientation combination. Please see [issue #42](https://code.google.com/p/osmtracker-android/issues/detail?id=#42) for details.
 
-  * **targetlayout** is mandatory for a _page_ button. Its value must match an existing layout name.
+  * **targetlayout** is mandatory for a `page` button. Its value must match an existing layout name.
 
 Some examples:
 
-```
+```xml
 <button type="voicerec" label="Record a voice note" icon="mic.png" />
 <button type="tag" label="Airport" icon="airport.png" />
 <button type="tag" label="Power line" />
 <button type="page" label="Amenity..." targetlayout="amenity" />
 ```
 
-# Full commented example
+# Complete commented example
 
-```
+```xml
 <layouts>
 
  <!-- Main layout, the first to be displayed -->
@@ -158,4 +150,4 @@ Some examples:
 
 Please see also the [default layout](https://github.com/nguillaumin/osmtracker-android/blob/master/res/xml/default_buttons_layout.xml) provided with application sources.
 
-(Please note that the "icon" attributes have no extension for this default layout because it's embedded in the application. User layouts **must** specify complete icon file names with extension).
+(Please note that the `icon` attributes have no extension for this default layout because it's embedded in the application. User layouts **must** specify complete icon file names with extension).
