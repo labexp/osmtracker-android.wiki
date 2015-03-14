@@ -12,13 +12,13 @@ After that you can play 3GP files with your preferred media player.
 
 ## Mac OS X
 
-QuickTime have native support for 3GP files.
+QuickTime has native support for 3GP files.
 
 ## Linux
 
-As suggested by misc2006, the following script can be used to convert 3GP into WAV and update the GPX file with new file names (assuming you've ffmpeg installed):
+As suggested by misc2006, the following script can be used to convert 3GP into WAV and update the GPX file with new file names (assuming you have `ffmpeg` installed):
 
-```
+```shell
 #!/bin/bash
 for file in *.3gpp
 do
