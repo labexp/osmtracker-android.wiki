@@ -1,4 +1,7 @@
 * _Changes since last release (these changes will come with the next market release)_
+  * ...
+
+* *v0.6.10*
   * Fix problem with some exported files not visible via MTP thanks to mvglasow.
   * Added button to export the database for debugging purposes.
 
