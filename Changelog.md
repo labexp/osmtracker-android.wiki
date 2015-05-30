@@ -1,5 +1,6 @@
 * _Changes since last release (these changes will come with the next market release)_
   * Fix problem with some exported files not visible via MTP thanks to mvglasow.
+  * Added button to export the database for debugging purposes.
 
 * *v0.6.9*
   * Fix issue with app. priority when using hardware media button.
