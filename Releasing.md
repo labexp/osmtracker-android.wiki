@@ -3,7 +3,7 @@ Here are the steps to follow for releasing a new version:
 * Gather changelog by looking at the Changelog wiki page and previous SCM commits.
 * Pull latest translations from Transifex: `tx pull -a`
 * Update manifest (`versionNumber`, `versionCode`), check that `debuggable` attribute is false, and commit it.
-  * Export signed application package using `ant release`.
+  * Export signed application package using `gradle clean assemble`.
   * Tag version in SCM:  `git tag -a 1.2.3`
   * Upload new APK into market, change screenshots if necessary.
   * Update app. market description to include changelog.
