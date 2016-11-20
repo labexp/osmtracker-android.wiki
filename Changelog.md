@@ -1,5 +1,6 @@
 * _Changes since last release (these changes will come with the next market release)_
-  * Fix a couple of resource leaks thanks to andrew659 
+  * Fix a couple of resource leaks thanks to andrew659
+  * Fix map tiles disappearing when screen is turned off
 
 * *v0.6.11*
   * Project completely moved to GitHub.
