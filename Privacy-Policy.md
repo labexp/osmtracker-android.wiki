@@ -14,9 +14,9 @@ party with the exception of the geolocation (GPS) data as explained thereafter.
 
 ## Data transmitted
 
-The geolocation (GPS) data is uploaded to Open Street Map when explicitly
+The geolocation (GPS) data is uploaded to OpenStreetMap when explicitly
 requested by the user via the "OSM Upload" feature. Please refer to the
-corresponding [Open Street Map Privacy Policy](http://wiki.openstreetmap.org/wiki/Privacy_Policy).
+corresponding [OpenStreetMap Privacy Policy](http://wiki.openstreetmap.org/wiki/Privacy_Policy).
 
-The data is sent as a GPX file, associated with the Open Street Map account of
+The data is sent as a GPX file, associated with the OpenStreetMap account of
 the user.
