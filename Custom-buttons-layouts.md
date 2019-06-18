@@ -1,23 +1,42 @@
+
 # Introduction
 
-Since v0.4.0, OSMTracker can use custom buttons layouts in addition to the default one. This allows you to have the best button layout that suits your activities, and remove unused buttons.
+Since v0.4.0, OSMTracker can use custom buttons layouts in addition to the default one. This allows you to have the best button layout that suits your activities, and remove unused buttons. Also, since v0.7 was added a new functionality to download custom layouts from a GitHub repository, in order to facilitate to all users the implementation of their custom layouts in their activities. 
 
-To choose a layout, use the corresponding setting in the Settings screen.
+# Downloading and installing custom layouts
+
+The new functionality of OSMTracker, that was added recently with the v0.7,  allows the download and installation of custom layouts from the application. Currently, this layouts are stored in [osmtracker-android-layouts](https://github.com/labexp/osmtracker-android-layouts) repository (which is taken as the default repository). 
+
+**Note:** To learn more about how to add your custom layout in the default repository (or create your own custom repository) consult the [wiki](https://github.com/labexp/osmtracker-android-layouts/wiki) in  the `osmtracker-android-layouts` repo.  
+
+To download and install a new layout, you need to go to your application settings and then scrolls until `Buttons presets`, press it. This will show a new screen with the default layout and the custom (`downloaded`) layouts that you already have in the phone. 
+
+![Buttons presets screen](https://lh3.googleusercontent.com/OvxMoiRlaAGaVF4_lYYApQIm9VAxOu9-_9cFqDEP3Z6vZ6bduzxthAkmWKCm5mYcTk7jXm_c7Lhh=s300 "Buttons presets Screen")  
+
+Once you are there, in the upper right corner you can see a green button (`+`), this button will display the `Available layouts` screen. In this screen will be show all the custom layouts that are available to download in the current repository. 
+
+![Available layouts Screen](https://lh3.googleusercontent.com/CygKl5Km8NhKjmBgsSusth-wggmVMjArRlFnF7nk9aCS8_TlpmkE8eH558yPrAv1UL_BJX6Y4bQ9=s300 "Available layouts Screen" )  
+ 
+Now, you just need to press in the custom layout that you want to download and a description will be shown, read the description and then press the `download button`to proceed. Return to the `Buttons presets` screen and the layout will be show list in the `DOWNLOADED LAYOUTS` section.  
+ 
+![](https://lh3.googleusercontent.com/NXmXtaFqwVVXsGd5VjcGrdaZTqm8PknFzPn4WXq3rcO_Pr_PHnjFkgGTWeHEJApN9BpzyPRqjVWd=s300)
+![](https://lh3.googleusercontent.com/qSUshEmVTo5uH058Db6zFIhE5AeHR-_IsluBtAcSJeFy6scwYz0RnTUZ_C5n1zYVm1j0SACsyulZ=s300)
+![](https://lh3.googleusercontent.com/wt-_4xvVhiABlgcaCXdzC7hXbzWSnGAWQ1mR78cIEqCtSrKKROViXNvhNs6eFpvmwHekSu6i4SO4=s300)    
+  
+To use it, only select it and that all. :)
 
 # Layout files
 
-Each layout is defined in a XML file that should be in a `/layouts` directory inside the main OSMTracker storage dir. Each layout must be defined in XML, in UTF-8, and the filename should end with **.xml**.
+Each layout is defined in a XML file that will be in a `/layouts` directory inside the main OSMTracker storage dir. Each layout must be defined in XML, in UTF-8, and the filename should end with **.xml**.
 
-**Note:** You have to manually create the `layouts` directory on your SD card (it isn't created by OSMTracker) then drop your XML files in it.
+**Note:** You have to manually create the `layouts` directory on your SD card (it isn't created by OSMTracker) then drop your XML files in it, if you wanna make the process manually, the new functionality makes it automatically.
 
 Ex (Storage dir. defined in settings is `/osmtracker`):
   * `/sdcard/osmtracker/layouts/cycling.xml`
   * `/sdcard/osmtracker/layouts/trek.xml`
   * ...
 
-Each file matching these criteria will be listed as a potential layout in the settings screen. If the layout is invalid (incorrect XML syntax) the application will display a black screen instead of buttons. You can then go back to settings, and choose the default layout to have the buttons displayed again.
-
-![](images/custom-layout/layout-list.png)
+Each file matching these criteria will be listed as a potential layout in the settings screen. If the layout is invalid (incorrect XML syntax) the application will display a black screen instead of buttons. You can then go back to `Settings -> Buttons presets`, and choose the default layout to have the buttons displayed again.
 
 # Defining a layout: XML syntax
 
