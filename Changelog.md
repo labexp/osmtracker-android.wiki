@@ -1,7 +1,71 @@
-* _Changes since last release (these changes will come with the next market release)_
+* *v0.7.1*
+  * Fix minor bugs.
+  * Change “New track” message in main screen.
+  * Add GPS logging distance option.
+  * Motion detection, minimum distance between subsequent track points.
+  * New languages available (Only ISO codes):
+    -   et
+    -   he
+    -   sq
+   * Some languages improves (only ISO codes):
+	   * ar
+	   * ca
+	   * cs-rCZ
+	   * da
+	   * de
+	   * el
+	   * es
+	   * fa-rIR
+	   * fi
+	   * fr-rFR
+	   * fr
+	   * gl
+	   * hr
+	   * hu
+	   * it
+	   * ja
+	   * kn
+	   * ko
+	   * lt
+	   * nb
+	   * nl
+	   * nn
+	   * pl
+	   * pt-rBR
+	   * pt-rPT
+	   * ru
+	   * sk
+	   * sl
+	   * sr
+	   * sv
+	   * th
+	   * uk
+	   * vi
+	   * zh-rCN
+	   * zh-rTW
+
+* *v0.7*
+  * Rewrite of download custom layouts functionality (close [#119](https://github.com/labexp/osmtracker-android/issues/119)). 
+  *  Improvements in Support android 6 permissions
+  * Change application icon
+  * Minor fixes ([#148](https://github.com/labexp/osmtracker-android/pull/148))
+  * Notifications issue fixed, set importance at low to avoid sound. (issue on android 8)
+  * Gradle file changed to "apply plugin" syntax (makes easier building the app for fdroid)
+  * set high contrast theme (issue on android 8)
+  * Upgrade min API to 16
+  * Change to version 0.7, code 42
+
+* *v0.6.12*
   * Fix a couple of resource leaks thanks to andrew659
   * Fix map tiles disappearing when screen is turned off
   * Fix crash with Hebrew locale
+  * Update SdkVersion to 26 (min to 11)
+  * Project changed internal maintainers from nguillaumin to labexp (GitHub)
+  * Package domain updated from me.guillaumin.android to net.osmtracker
+  * Support for Android 6 permissions
+  * Fix Travis build thanks to floscher
+  * Fix error 500 when upload GPX data to OSM
+  * Update gradle version to 4.5
 
 * *v0.6.11*
   * Project completely moved to GitHub.
