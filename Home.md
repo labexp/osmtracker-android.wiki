@@ -14,6 +14,6 @@ I used it for months before switching to an Android device, and as there didn't 
 It's still a work in progress and needs a lot of testing and improvements. Please read the [known limitations](Limitations) before using it. You can help by submitting patches for new features or issues, or by [Translating](Translating), like many generous contributors have already done.
                                                                                 
 Available via Google Play (Scan following barcode) or as a download on this website.
-Feel free to post a [new issue](https://github.com/nguillaumin/osmtracker-android/issues) for any inquiries or help.
+Feel free to post a [new issue](https://github.com/labexp/osmtracker-android/issues) for any inquiries or help.
                                                                                 
-![http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=market%3A%2F%2Fdetails%3Fid%3Dme.guillaumin.android.osmtracker&dummy=qr.png](http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=market%3A%2F%2Fdetails%3Fid%3Dme.guillaumin.android.osmtracker&dummy=qr.png)
+![http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=market%3A%2F%2Fdetails%3Fid%3Dnet.osmtracker&dummy=qr.png](http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=market%3A%2F%2Fdetails%3Fid%3Dnet.osmtracker&dummy=qr.png)
