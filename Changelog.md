@@ -3,46 +3,8 @@
   * Change “New track” message in main screen.
   * Add GPS logging distance option.
   * Motion detection, minimum distance between subsequent track points.
-  * New languages available (Only ISO codes):
-    -   et
-    -   he
-    -   sq
-   * Some languages improves (only ISO codes):
-	   * ar
-	   * ca
-	   * cs-rCZ
-	   * da
-	   * de
-	   * el
-	   * es
-	   * fa-rIR
-	   * fi
-	   * fr-rFR
-	   * fr
-	   * gl
-	   * hr
-	   * hu
-	   * it
-	   * ja
-	   * kn
-	   * ko
-	   * lt
-	   * nb
-	   * nl
-	   * nn
-	   * pl
-	   * pt-rBR
-	   * pt-rPT
-	   * ru
-	   * sk
-	   * sl
-	   * sr
-	   * sv
-	   * th
-	   * uk
-	   * vi
-	   * zh-rCN
-	   * zh-rTW
+  * New languages available (Only ISO codes): et, he and sq
+  * Some languages improves (only ISO codes): ar, ca, cs-rCZ, da, de, el, es, fa-rIR, fi, fr-rFR, fr, gl, hr, hu, it, ja, kn, ko, lt, nb, nl, nn, pl, pt-rBR, pt-rPT, ru, sk, sl, sr, sv, th, uk, vi, zh-rCN, zh-rTW
 
 * *v0.7*
   * Rewrite of download custom layouts functionality (close [#119](https://github.com/labexp/osmtracker-android/issues/119)). 
