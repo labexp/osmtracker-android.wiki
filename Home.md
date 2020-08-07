@@ -1,5 +1,5 @@
 OSMTracker stands for [OpenStreetMap](https://www.openstreetmap.org/) Tracker. It allows you to track your journey and mark significant way points.
-Way points can be marked with a tag using a button, with a quick voice record, a text note or by taking a picture. The various button pages and layouts [can be customized](Custom buttons layouts) to suit your OpenStreetMap activities. You can view your current track on top of an OpenStreetMap background.
+Way points can be marked with a tag using a button, with a quick voice record, a text note or by taking a picture. The various button pages and layouts [can be customized](Custom-buttons-layouts) to suit your OpenStreetMap activities. You can view your current track on top of an OpenStreetMap background.
                                                                                 
 ![](wiki/images/screenshot-01.png)
 ![](wiki/images/screenshot-02.png)
