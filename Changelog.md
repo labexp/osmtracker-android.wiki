@@ -1,21 +1,23 @@
+* *v0.7.2*
+  * Fix bugs with background map and uploading tracks to OSM.
+  * Improvements in map and trace visualization.
+  * GPX files include keywords and description in a new metadata section.
+
 * *v0.7.1*
-  * Fix minor bugs.
   * Change “New track” message in main screen.
   * Add GPS logging distance option.
   * Motion detection, minimum distance between subsequent track points.
-  * New languages available (Only ISO codes): et, he and sq
-  * Some languages improves (only ISO codes): ar, ca, cs-rCZ, da, de, el, es, fa-rIR, fi, fr-rFR, fr, gl, hr, hu, it, ja, kn, ko, lt, nb, nl, nn, pl, pt-rBR, pt-rPT, ru, sk, sl, sr, sv, th, uk, vi, zh-rCN, zh-rTW
+  * Updated translations. (new languages available: et, he and sq)
 
 * *v0.7*
   * Rewrite of download custom layouts functionality (close [#119](https://github.com/labexp/osmtracker-android/issues/119)). 
-  *  Improvements in Support android 6 permissions
+  * Improvements in Support android 6 permissions
   * Change application icon
   * Minor fixes ([#148](https://github.com/labexp/osmtracker-android/pull/148))
   * Notifications issue fixed, set importance at low to avoid sound. (issue on android 8)
   * Gradle file changed to "apply plugin" syntax (makes easier building the app for fdroid)
   * set high contrast theme (issue on android 8)
   * Upgrade min API to 16
-  * Change to version 0.7, code 42
 
 * *v0.6.12*
   * Fix a couple of resource leaks thanks to andrew659
