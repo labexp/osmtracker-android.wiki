@@ -1,7 +1,7 @@
 Here are the steps to follow for releasing a new version:
 
 * Gather changelog by looking at the Changelog wiki page and previous SCM commits.
-* Pull latest translations from Transifex: `tx pull -a`
+* Pull latest translations from Transifex with at least 1% of completeness: `tx pull --minimum-perc 1`
 * Update manifest (`versionNumber`, `versionCode`), check that `debuggable` attribute is false, and commit it.
   * Ensure signing details are in `$HOME/.gradle/gradle.properties`.
   * Export signed application package using `gradle clean assembleRelease`.
