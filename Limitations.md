@@ -1,7 +1,4 @@
 # Limitations
-
-  * Photo taken with the application are limited to 512x384 size on Android 1.x devices.
-    * It's due to a bug in the Android built-in camera application on which OSMTracker relies (http://code.google.com/p/android/issues/detail?id=1480). Seems to be fixed in Android 2.x.
   * Supports only 3GPP format for voice recording.
     * This is a limitation of Android SDK which is unable to record in mp3 (See http://developer.android.com/reference/android/media/MediaRecorder.OutputFormat.html).
   * "Hardware" GPS logging interval cannot be set.
@@ -19,3 +16,9 @@
     * **Fixed in v0.3.5**, but some buttons needs redesign to fit better in landscape mode.
   * The display track screen is not (yet) updated in real time.
     * **Fixed in v0.4.0**
+
+  * Photo taken with OSM Tracker are limited to 512x384 size on Android 1.x devices.
+    * It's due to a bug in the Android built-in camera application on which OSMTracker relies (http://code.google.com/p/android/issues/detail?id=1480). Seems to be fixed in Android 2.x.
+    * **It should no longer be a concern due to the fact that 1.0, 1.1, Android Cupcake 1.5, Android Donut 1.6 versions are no longer supported by Google** [See more about this](https://support.google.com/android/thread/118703101/sign-in-on-android-devices-running-android-2-3-7-or-lower-will-not-be-allowed-starting-september-27?hl=en).   
+
+
