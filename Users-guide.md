@@ -1,9 +1,8 @@
 
 ## Main features
-1. Start a new track: click on any of the two buttons circled.
-2. Select a proper label from the buttons menu: wait until the GPS signal
-is fixed (green bars).
-3. Click the button that fits the most, according to the feature you want to be mapped in your trace. Add voice recordings, take pics and text notes if necessary.
+1. Start a new track: click on any of the two buttons circled.<br>
+2. Select a proper label from the buttons menu: wait until the GPS signal is fixed (green bars).<br>
+3. Click the button that fits the most, according to the feature you want to be mapped in your trace. Add voice recordings, take pics and text notes if necessary.<br>
 ![OSMT-1](https://user-images.githubusercontent.com/54974335/166084798-0b00ce4a-a575-42b3-b44d-3503b71c3943.png)
 ![OSMT-2](https://user-images.githubusercontent.com/54974335/166084795-a0241ed4-6235-4200-abaf-302c19a7a8f4.png)
 ![OSMT-3](https://user-images.githubusercontent.com/54974335/166084797-c0eeb298-2c6c-4e4e-b581-860909ea9bc9.png)
