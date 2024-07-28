@@ -171,4 +171,4 @@ Please see also the [default layout](https://github.com/nguillaumin/osmtracker-a
 
 (Please note that the `icon` attributes have no extension for this default layout because it's embedded in the application. User layouts **must** specify complete icon file names with extension).
 
-You can watch a presentation at SotM2024-fr (State of the Map France) by following this link (with English subtitles)[Peertube Openstreetmap France](http://peertube.openstreetmap.fr/w/51rvQ2UVMbC8fwUs9NZB8y?subtitle=en)
+You can watch a presentation at SotM2024-fr (State of the Map France) by following this link (with English subtitles) [Peertube Openstreetmap France](http://peertube.openstreetmap.fr/w/51rvQ2UVMbC8fwUs9NZB8y?subtitle=en)
