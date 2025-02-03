@@ -14,7 +14,7 @@
 
 6. Stop and save your track: when you’ve finished tracking your route press the floppy disk icon.<br>
 ![OSMT-6](https://user-images.githubusercontent.com/54974335/166085299-a5a8a398-2a6a-4e0f-a74a-5e911470c254.png)
-7. Rename and describe your track: press and hold a track in the main window as seen in section 1. Export your track as a .gpx file, it’ll be stored in a default directory in the SD card or a directory of your choice.
+7. Rename and describe your track: Press and hold a track in the main window as seen in section 1. You can rename and add a description to your track. When exporting, the track will be saved as a .gpx file in the Documents folder of the internal storage. Additionally, any images taken during the track recording will also be saved in the same directory. These files will be accessible through the file manager and gallery.
 8. Resume a track and upload a track to OSM.
 
 ![OSMT-7](https://user-images.githubusercontent.com/54974335/166085391-63d62e20-fd4c-42a1-a089-03acd7c71d87.png)
