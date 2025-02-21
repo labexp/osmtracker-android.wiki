@@ -1,3 +1,9 @@
+* *Version 2024.07.09*
+  * Features: Switch to Oauth2, multiple segments per track functionality.
+  * Improvements: update translations
+  * Bug fixes: Export tracks and custom layouts in scoped storage in android 11+
+  * Known bugs:take photos in traces is not working
+
 * *v0.7.2*
   * Fix bugs with background map and uploading tracks to OSM.
   * Improvements in map and trace visualization.
