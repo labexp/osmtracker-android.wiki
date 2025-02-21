@@ -1,4 +1,4 @@
-* *Version 2024.07.09*
+* *2024.07.09*
   * Features: Switch to Oauth2, multiple segments per track functionality.
   * Improvements: update translations
   * Bug fixes: Export tracks and custom layouts in scoped storage in android 11+
