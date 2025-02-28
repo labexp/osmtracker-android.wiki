@@ -1,3 +1,5 @@
+**For newer versions: see https://github.com/labexp/osmtracker-android/releases**
+
 * *2024.07.09*
   * Features: Switch to Oauth2, multiple segments per track functionality.
   * Improvements: update translations
