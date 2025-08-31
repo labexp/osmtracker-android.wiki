@@ -1,6 +1,7 @@
 # Privacy Policy for OSMTracker for Android™
+August 31, 2025
 
-## Data collected
+## Data collection
 
 OSMTracker collects the following data:
 
@@ -9,14 +10,10 @@ OSMTracker collects the following data:
 * Sound recordings (when explicitly requested via a sound-type waypoint)
 * Notes (when explicitly requested via a note-type waypoint)
 
-This data is local to the Android phone, and not transmitted to any third
-party with the exception of the geolocation (GPS) data as explained thereafter.
+Data is local to the Android device, accessed by OSMTracker for Android for on-device access/processing. Data is only transmitted to any third party under user-initiated action, as explained thereafter.
 
-## Data transmitted
+## Data Sharing
 
-The geolocation (GPS) data is uploaded to OpenStreetMap when explicitly
-requested by the user via the "OSM Upload" feature. Please refer to the
-corresponding [OpenStreetMap Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
-
-The data is sent as a GPX file, associated with the OpenStreetMap account of
-the user.
+OSMTracker shares collected data to a third party based on a specific user-initiated action, where the user reasonably expects the data to be shared. Data is uploaded associated with the corresponding account of the user to: 
+* OpenStreetMap when explicitly requested by the user via the "OSM Upload" feature (see [OpenStreetMap Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy)) 
+* GitHub when explicitly requested by the user via the "GitHub Upload" feature (see [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)).
