@@ -17,3 +17,12 @@ Available via Google Play (Scan following barcode), on [F-droid](https://f-droid
 Feel free to post a [new issue](https://github.com/labexp/osmtracker-android/issues) for any inquiries or help.
                                                                                 
 ![http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=market%3A%2F%2Fdetails%3Fid%3Dnet.osmtracker&dummy=qr.png](http://chart.apis.google.com/chart?cht=qr&chs=150x150&chl=market%3A%2F%2Fdetails%3Fid%3Dnet.osmtracker&dummy=qr.png)
+
+## Community & Support  
+
+We now have a **Telegram group** to facilitate quick communication between users, developers, translators, and contributors.  
+Join the conversation here 👉 [https://t.me/OSMTracker](https://t.me/OSMTracker)  
+
+Use this space for real-time help, guidance, and community discussions.  
+For bug reports or feature requests, please continue using [GitHub Issues](https://github.com/labexp/osmtracker-android/issues).
+
