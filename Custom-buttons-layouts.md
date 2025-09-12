@@ -3,6 +3,10 @@
 
 Since v0.4.0, OSMTracker can use custom buttons layouts in addition to the default one. This allows you to have the best button layout that suits your activities, and remove unused buttons. Also, since v0.7 was added a new functionality to download custom layouts from a GitHub repository, in order to facilitate to all users the implementation of their custom layouts in their activities. 
 
+In addition, there is a **pilot web application** available that allows you to easily create custom button layouts: [OSM Layout Creator](https://osmlayoutsmith.github.io/OSM_LayoutCreator/).
+
+This application was presented at **State of the Map Latam 2025**, and the presentation (in Spanish) can be found here: [Web application to create custom button layouts for OSMTracker](https://commons.wikimedia.org/w/index.php?title=File%3AAplicaci%C3%B3n_web_para_crear_disposiciones_de_botones_personalizadas_para_el_OSMTracker.pdf&page=7).  
+
 # Downloading and installing custom layouts
 
 The new functionality of OSMTracker, that was added recently with the v0.7,  allows the download and installation of custom layouts from the application. Currently, this layouts are stored in [osmtracker-android-layouts](https://github.com/labexp/osmtracker-android-layouts) repository (which is taken as the default repository). 
