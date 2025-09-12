@@ -171,7 +171,7 @@ Some examples:
 
 # See also
 
-Please see also the [default layout](https://github.com/nguillaumin/osmtracker-android/tree/master/app/src/main/res/xml/default_buttons_layout.xml) provided with application sources.
+Please see also the [default layout](https://github.com/labexp/osmtracker-android/tree/master/app/src/main/res/xml/default_buttons_layout.xml) provided with application sources.
 
 (Please note that the `icon` attributes have no extension for this default layout because it's embedded in the application. User layouts **must** specify complete icon file names with extension).
 
